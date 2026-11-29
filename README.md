@@ -298,6 +298,7 @@ The [accessibility tree](https://developer.mozilla.org/en-US/docs/Glossary/Acces
 - [Kingy.ai AI API Price Index](https://kingy.ai/kapi/price-index/) - Versioned, source-audited prices for exact API offerings; preserves seller, route, region, service tier, billing mode, cache treatment, and context band, with CC BY JSON/CSV and SHA-256 manifests.
 - [CostGoat](https://costgoat.com/compare/llm-api) - 302+ APIs from 10+ providers.
 - [Langtail](https://langtail.com/llm-price-comparison) - Side-by-side comparison.
+- [LLM Cost](https://llmcost.tech/) - Official LLM API prices for 107 models, each with its source link and check date; free calculator and open CC BY 4.0 prices.json/CSV.
 - [WhatLLM](https://whatllm.org/) - 256 models, 43+ providers, weekly updates.
 
 ### Provider Pricing Pages
