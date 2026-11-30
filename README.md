@@ -154,6 +154,7 @@ Reduce prompt size while preserving information quality.
 - [sqz](https://github.com/ojuschugh1/sqz) - Rust CLI and MCP proxy that compresses tool output deterministically with no LLM calls; 24.7% average reduction across 3,003 real compressions, up to 92% on repeated output. ![Stars](https://img.shields.io/github/stars/ojuschugh1/sqz)
 - [caveman](https://github.com/JuliusBrussee/caveman) - Claude Code plugin that instructs the model to answer in terse "caveman" style; the maintainers' A/B over 54 Claude Code runs measured 33.2% fewer input tokens with 18 of 18 tasks still passing. ![Stars](https://img.shields.io/github/stars/JuliusBrussee/caveman)
 - [ripwire](https://github.com/redhat-et/ripwire) - Zero-dependency C++ CLI and MCP server from Red Hat Emerging Technologies that gives coding agents a ranked symbol and call-graph map instead of whole-file reads; signatures are 74.7% fewer bytes than full bodies at top-50, though the project's own 12-question comparison also shows fewer questions fully answered than plain grep-and-read (Apache-2.0). ![Stars](https://img.shields.io/github/stars/redhat-et/ripwire)
+- [VacuumPrompts](https://vacuumprompts.com) - Free local Windows app that sits between GitHub Copilot, Codex or ChatGPT and the model, shows each request's token breakdown and trims re-sent history and tool output before it is sent; 58% fewer input tokens in one 48-call Codex session, a benchmark run by its own author. Free, closed source.
 
 ### Research
 
