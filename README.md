@@ -290,6 +290,7 @@ The [accessibility tree](https://developer.mozilla.org/en-US/docs/Glossary/Acces
 
 ### Live Pricing Tools
 
+- [AIsh.li Gemini Token Cost Calculator](https://aish.li/en/cost/tokens) - Free multimodal cost estimator for Gemini models covering text, cached discount, image, audio, video, and PDF tokens across 8 currencies.
 - [Price Per Token](https://pricepertoken.com/) - Daily-updated, 300+ models.
 - [Artificial Analysis Calculator](https://artificialanalysis.ai/tools/llm-price-calculator) - Free calculator, 100+ models.
 - [Artificial Analysis Leaderboard](https://artificialanalysis.ai/leaderboards/models) - Quality + price + speed.
