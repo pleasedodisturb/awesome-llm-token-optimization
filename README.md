@@ -293,7 +293,7 @@ The [accessibility tree](https://developer.mozilla.org/en-US/docs/Glossary/Acces
 - [Price Per Token](https://pricepertoken.com/) - Daily-updated, 300+ models.
 - [Artificial Analysis Calculator](https://artificialanalysis.ai/tools/llm-price-calculator) - Free calculator, 100+ models.
 - [Artificial Analysis Leaderboard](https://artificialanalysis.ai/leaderboards/models) - Quality + price + speed.
-- [ByteCosts](https://bytecosts.com/tools/ai-provider-pricing/) - Source-linked AI model pricing index (327 providers, 9,457 priced models), append-only price-change ledger, and client-side calculators for prompt caching, agent context growth, and self-hosting break-even ([JSON feed](https://bytecosts.com/ai-pricing-index.json), CC BY 4.0).
+- [ByteCosts](https://bytecosts.com/tools/ai-provider-pricing/) - AI cost calculator and comparison site with client-side calculators for prompt caching, agent context growth, and self-hosting break-even.
 - [Simon Willison's LLM Prices](https://llm-prices.com/) - Interactive calculator (moved from tools.simonwillison.net in May 2025).
 - [Helicone LLM Cost Comparison](https://www.helicone.ai/llm-cost) - 300+ model calculator.
 - [Kingy.ai AI API Price Index](https://kingy.ai/kapi/price-index/) - Versioned, source-audited prices for exact API offerings; preserves seller, route, region, service tier, billing mode, cache treatment, and context band, with CC BY JSON/CSV and SHA-256 manifests.
