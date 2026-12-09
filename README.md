@@ -290,6 +290,7 @@ The [accessibility tree](https://developer.mozilla.org/en-US/docs/Glossary/Acces
 
 ### Live Pricing Tools
 
+- [Aiholics AI API Pricing Tracker](https://aiholics.com/ai-api-pricing/) - Free, 290+ models at OpenRouter list rates, checked every 30 minutes, with a workload cost calculator and a dated price-change log.
 - [Price Per Token](https://pricepertoken.com/) - Daily-updated, 300+ models.
 - [Artificial Analysis Calculator](https://artificialanalysis.ai/tools/llm-price-calculator) - Free calculator, 100+ models.
 - [Artificial Analysis Leaderboard](https://artificialanalysis.ai/leaderboards/models) - Quality + price + speed.
