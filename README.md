@@ -290,6 +290,7 @@ The [accessibility tree](https://developer.mozilla.org/en-US/docs/Glossary/Acces
 
 ### Live Pricing Tools
 
+- [AI Token Price](https://aitokenprice.com) - Prices for 51 current LLM APIs (115 listed), each checked on the provider's own pricing page with check date and source, plus cost calculators, price history, MCP server and free CC BY 4.0 data files.
 - [Price Per Token](https://pricepertoken.com/) - Daily-updated, 300+ models.
 - [Artificial Analysis Calculator](https://artificialanalysis.ai/tools/llm-price-calculator) - Free calculator, 100+ models.
 - [Artificial Analysis Leaderboard](https://artificialanalysis.ai/leaderboards/models) - Quality + price + speed.
