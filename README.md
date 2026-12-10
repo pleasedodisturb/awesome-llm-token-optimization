@@ -198,7 +198,7 @@ Rule-based lossless distillation achieves **3-4:1 compression** without any mode
 - [Advanced Chunking (Galileo)](https://galileo.ai/blog/mastering-rag-advanced-chunking-techniques-for-llm-applications) - Agentic and LLM-based.
 - [Efficient Context Management (JetBrains)](https://blog.jetbrains.com/research/2025/12/efficient-context-management/) - Observation masking vs summarization.
 - [Chonkie](https://github.com/feyninc/chonkie) - Lightweight chunking library with token-aware, semantic, and code chunkers for RAG pipelines (MIT). ![Stars](https://img.shields.io/github/stars/feyninc/chonkie)
-- [past.dev](https://past.dev) - Hosted memory API that returns ranked, dated source evidence relevant to each agent request instead of replaying full history (vendor example on its homepage: 8.6K vs 33K tokens read on one task); free tier.
+- [past.dev](https://past.dev) - Hosted memory API that returns ranked, dated source evidence relevant to each agent request instead of replaying full history (vendor example on its homepage: 8.6K vs 33K tokens read on one task); one-time sign-up credits, then pay as you go; MIT-licensed Claude Code plugin.
 
 ## KV Cache Optimization
 
