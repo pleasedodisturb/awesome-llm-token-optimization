@@ -95,6 +95,7 @@ Put the static system prompt and profile first and size it for the highest minim
 ### Tools
 
 - [autocache](https://github.com/montevive/autocache) - Transparent Anthropic proxy that auto-injects `cache_control` breakpoints at optimal positions; up to 90% cost and 85% latency reduction. ![Stars](https://img.shields.io/github/stars/montevive/autocache)
+- [llmtap](https://github.com/AshishAgrawal101/llmtap) - Compares consecutive LLM requests to identify prompt changes that break cache reuse and estimates the extra cost. ![Stars](https://img.shields.io/github/stars/AshishAgrawal101/llmtap)
 
 ## Batch APIs
 
