@@ -114,6 +114,7 @@ Route simple tasks to cheaper models. Published routers report 2x+ cost cuts at 
 
 ### Frameworks
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway in Go and React, with OpenAI- and Anthropic-compatible APIs, upstream key-pool failover, rate limits, and prepaid usage billing. ![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel)
 - [RouteLLM](https://github.com/lm-sys/RouteLLM) - Open-source LLM router by LMSYS. Trains routers from preference data; 2x+ cost reduction. **Note: last commit Aug 2024; LMSYS team shifted focus to Chatbot Arena.** ![Stars](https://img.shields.io/github/stars/lm-sys/RouteLLM)
 - [LiteLLM](https://github.com/BerriAI/litellm) - SDK + proxy for 100+ LLMs with routing, cost tracking. Strategies: least-busy, cost-based, latency-based. ![Stars](https://img.shields.io/github/stars/BerriAI/litellm)
 - [NotDiamond](https://www.notdiamond.ai/) - Hosted per-query best-model selection; the original Python SDK was archived in Dec 2025 and development continues in [not-diamond-python](https://github.com/Not-Diamond/not-diamond-python).
