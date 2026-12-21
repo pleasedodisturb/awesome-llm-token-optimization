@@ -238,6 +238,7 @@ _The full KV-cache paper table lives in the Academic Papers section below._
 ### Educational
 
 - [mini-sglang](https://github.com/sgl-project/mini-sglang) - Learn LLM serving internals.
+- [NoctHost GPU LLM benchmark](https://nocthost.com/gpu-llm-speed) - Measured Ollama generation throughput on cloud GPUs with a downloadable CSV and tokens-per-dollar estimates.
 - [tiny-llm](https://github.com/skyzh/tiny-llm) - Build a tiny vLLM on Apple Silicon.
 - [InferenceX](https://github.com/SemiAnalysisAI/InferenceX) - SemiAnalysis's open benchmark harness measuring throughput and cost per million tokens across inference engines and hardware (Apache-2.0). ![Stars](https://img.shields.io/github/stars/SemiAnalysisAI/InferenceX)
 
