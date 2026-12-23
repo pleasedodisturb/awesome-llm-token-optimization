@@ -290,14 +290,15 @@ The [accessibility tree](https://developer.mozilla.org/en-US/docs/Glossary/Acces
 
 ### Live Pricing Tools
 
-- [Price Per Token](https://pricepertoken.com/) - Daily-updated, 300+ models.
 - [Artificial Analysis Calculator](https://artificialanalysis.ai/tools/llm-price-calculator) - Free calculator, 100+ models.
 - [Artificial Analysis Leaderboard](https://artificialanalysis.ai/leaderboards/models) - Quality + price + speed.
-- [Simon Willison's LLM Prices](https://llm-prices.com/) - Interactive calculator (moved from tools.simonwillison.net in May 2025).
+- [CostGoat](https://costgoat.com/compare/llm-api) - 302+ APIs from 10+ providers.
 - [Helicone LLM Cost Comparison](https://www.helicone.ai/llm-cost) - 300+ model calculator.
 - [Kingy.ai AI API Price Index](https://kingy.ai/kapi/price-index/) - Versioned, source-audited prices for exact API offerings; preserves seller, route, region, service tier, billing mode, cache treatment, and context band, with CC BY JSON/CSV and SHA-256 manifests.
-- [CostGoat](https://costgoat.com/compare/llm-api) - 302+ APIs from 10+ providers.
 - [Langtail](https://langtail.com/llm-price-comparison) - Side-by-side comparison.
+- [modelpick](https://modelpick.dev/) - Compares API token prices by model and flags missing cache write rates.
+- [Price Per Token](https://pricepertoken.com/) - Daily-updated, 300+ models.
+- [Simon Willison's LLM Prices](https://llm-prices.com/) - Interactive calculator (moved from tools.simonwillison.net in May 2025).
 - [WhatLLM](https://whatllm.org/) - 256 models, 43+ providers, weekly updates.
 
 ### Provider Pricing Pages
