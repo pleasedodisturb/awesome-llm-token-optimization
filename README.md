@@ -285,6 +285,7 @@ The [accessibility tree](https://developer.mozilla.org/en-US/docs/Glossary/Acces
 - [tiktoken](https://github.com/openai/tiktoken) - OpenAI's fast BPE tokenizer (Python/Rust), 3-6x faster.
 - [LangSmith Cost Tracking](https://docs.langchain.com/langsmith/cost-tracking) - Automatic recording with dashboards.
 - [LlamaIndex Cost Analysis](https://docs.llamaindex.ai/en/stable/understanding/evaluating/cost_analysis/) - Estimate costs before calls.
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source AI agent tracing that records tokens and cache tokens per LLM call, plus USD cost for models in its pricing table ([cost tracking docs](https://traceroot.ai/docs/tracing/cost-tracking)). ![Stars](https://img.shields.io/github/stars/traceroot-ai/traceroot)
 
 ## Pricing Comparison
 
