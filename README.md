@@ -25,7 +25,7 @@ Building with LLMs is expensive. An agent processing 10 reasoning steps can cons
 
 ## Quick Wins
 
-Hit list as of 2026-12-20: the best single levers, with verified savings and where each number comes from.
+Hit list as of 2026-12-27: the best single levers, with verified savings and where each number comes from.
 
 | Strategy                                | Savings                                                                                                                                                                           | Effort                                                                                                                                                                | Link                              |
 | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
@@ -315,7 +315,7 @@ The [accessibility tree](https://developer.mozilla.org/en-US/docs/Glossary/Acces
 
 ### Notable Recent Pricing (June–December 2026)
 
-_Prices per million tokens, checked 2026-12-20._
+_Prices per million tokens, checked 2026-12-27._
 
 | Model                         | Input /MTok   | Output /MTok  | Notes                                                                                                                                                                                                                                                                                                                                                                  |
 | ----------------------------- | ------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -466,6 +466,7 @@ _Prices per million tokens, checked 2026-12-20._
 | [Beyond Token Savings](https://arxiv.org/abs/2609.32961)                    | 2026 | 65 compression policies across 3 models (~35,000 runs): policies that cut tokens to a third can run 20-80% slower end to end                                                               |
 | [SWE-Pruner](https://arxiv.org/abs/2601.16746)                              | 2026 | Goal-hinted 0.6B skimmer prunes file-read output for coding agents; 23-54% token reduction at under 1% success loss, up to 14.84x on LongCodeQA                                            |
 | [Token Reduction Is Not Cost Reduction](https://arxiv.org/abs/2607.12161)   | 2026 | Caveat study: 38.4% fewer tool-output tokens yet 6.8% higher billed cost in paired Claude Code runs (r=0.15 between tokens saved and dollars saved)                                        |
+| [Evidence-Retention Benchmark](https://arxiv.org/abs/2612.22551)            | 2026 | No compression method keeps more than ~two-thirds of facts scattered through prose at equal savings; best method depends on evidence location (Dec 2026)                                   |
 
 ### KV Cache & Inference
 
