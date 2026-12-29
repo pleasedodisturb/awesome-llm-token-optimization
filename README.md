@@ -94,6 +94,7 @@ Put the static system prompt and profile first and size it for the highest minim
 
 ### Tools
 
+- [AISIX](https://github.com/api7/aisix) - Injects prompt cache breakpoints for direct Anthropic models at the gateway so clients can reuse prompt prefixes without code changes. ![Stars](https://img.shields.io/github/stars/api7/aisix)
 - [autocache](https://github.com/montevive/autocache) - Transparent Anthropic proxy that auto-injects `cache_control` breakpoints at optimal positions; up to 90% cost and 85% latency reduction. ![Stars](https://img.shields.io/github/stars/montevive/autocache)
 
 ## Batch APIs
